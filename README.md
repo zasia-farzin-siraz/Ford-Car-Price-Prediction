@@ -34,6 +34,7 @@ This project predicts the selling price of Ford cars using Machine Learning. The
 - Feature Scaling
 - Train-Test Split
 - Linear Regression Model
+- Comparison with Decision Tree, Random Forest, and Gradient Boosting Regressors
 - Model Evaluation using R² Score
 
 ---
@@ -53,7 +54,10 @@ This project predicts the selling price of Ford cars using Machine Learning. The
 
 ## 🤖 Machine Learning Model
 
-- Linear Regression
+- Linear Regression (Primary Model)
+- Decision Tree Regressor
+- Random Forest Regressor
+- Gradient Boosting Regressor
 
 ---
 
